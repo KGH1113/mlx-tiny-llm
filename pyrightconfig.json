@@ -1,0 +1,15 @@
+{
+  "include": ["tiny_lm"],
+  "exclude": [
+    "**/__pycache__",
+    "artifacts",
+    "data",
+    ".venv"
+  ],
+  "pythonVersion": "3.11",
+  "venvPath": ".",
+  "venv": ".venv",
+  "typeCheckingMode": "basic",
+  "reportMissingTypeStubs": "none"
+}
+
